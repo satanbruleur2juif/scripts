@@ -1,3 +1,4 @@
+-- made by gemini 4 hydrogen yes ai slop
 -- file protect by LARPCA
 --  _       _    ____  ____   ____    _
 -- | |     / \  |  _ \|  _ \ / ___|  / \
