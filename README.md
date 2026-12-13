@@ -17,6 +17,7 @@ Collection de scripts Lua conçus pour différents jeux Roblox.
 | `sniper-arena.lua` | Sniper Arena |
 | `steal-a-egg.lua` | Steal an Egg |
 | `bloxstrike.luau` | Bloxstrike |
+| `Bladeball.lua` | Bladeball |
 | `universal.lua` | Script universel |
 
 ## Prérequis
